@@ -194,6 +194,8 @@ a:hover { color: var(--accent-deep); text-decoration-thickness: 2px; }
   max-width: 70ch;
 }
 .fig-source a { color: var(--accent); font-weight: 600; white-space: nowrap; }
+.fig-note { display: block; margin-bottom: 4px; }
+.fig-note a { font-weight: 500; }
 .fig-source {
   padding: 12px 24px 16px;
   border-top: 1px solid var(--rule);
